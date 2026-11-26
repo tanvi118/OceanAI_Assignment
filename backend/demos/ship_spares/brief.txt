@@ -1,0 +1,1 @@
+Build a ship spares procurement assistant that uses the supplied catalogue and supplier documents to locate spare parts, compare supplier facts, calculate order totals, and cite evidence. It must not invent prices, stock or warranty terms.

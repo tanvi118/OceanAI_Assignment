@@ -1,0 +1,8 @@
+{
+  "document_coverage": 1.0,
+  "retrieval_success": 0.583,
+  "groundedness": 0.778,
+  "refusal_correctness": 0.667,
+  "eval_diversity": 1.0,
+  "unresolved_failures": 8
+}

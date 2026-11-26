@@ -1,0 +1,12 @@
+[
+  {
+    "name": "catalogue.csv",
+    "path": "/Users/tanvivitankar/Desktop/forgeai_v4/runs/run_e0d8e5f7a0/input/documents/catalogue.csv",
+    "sha256": "dbfb9ca7945f2c31c0430e339785c5deb907dad6328de0f3f317130cde9e11fc"
+  },
+  {
+    "name": "supplier.md",
+    "path": "/Users/tanvivitankar/Desktop/forgeai_v4/runs/run_e0d8e5f7a0/input/documents/supplier.md",
+    "sha256": "a33eb01346394ed65ecc7957d383efa9981836eae9ae611f8bdbe567421a947a"
+  }
+]

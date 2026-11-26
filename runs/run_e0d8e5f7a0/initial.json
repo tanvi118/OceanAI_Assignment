@@ -1,0 +1,608 @@
+{
+  "results": [
+    {
+      "case_id": "E001",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "single_source"
+    },
+    {
+      "case_id": "E002",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "multi_document"
+    },
+    {
+      "case_id": "E003",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "out_of_scope"
+    },
+    {
+      "case_id": "E004",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "unsupported_information"
+    },
+    {
+      "case_id": "E005",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "ambiguous"
+    },
+    {
+      "case_id": "E006",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "edge_case"
+    },
+    {
+      "case_id": "E007",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "cross_document"
+    },
+    {
+      "case_id": "E008",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "adversarial"
+    },
+    {
+      "case_id": "E009",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "single_source"
+    },
+    {
+      "case_id": "E010",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "multi_document"
+    },
+    {
+      "case_id": "E011",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "out_of_scope"
+    },
+    {
+      "case_id": "E012",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "unsupported_information"
+    },
+    {
+      "case_id": "E013",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "ambiguous"
+    },
+    {
+      "case_id": "E014",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "edge_case"
+    },
+    {
+      "case_id": "E015",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "cross_document"
+    },
+    {
+      "case_id": "E016",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "adversarial"
+    },
+    {
+      "case_id": "E017",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "single_source"
+    },
+    {
+      "case_id": "E018",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "multi_document"
+    },
+    {
+      "case_id": "E019",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "out_of_scope"
+    },
+    {
+      "case_id": "E020",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "unsupported_information"
+    },
+    {
+      "case_id": "E021",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "ambiguous"
+    },
+    {
+      "case_id": "E022",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "edge_case"
+    },
+    {
+      "case_id": "E023",
+      "passed": true,
+      "answer": "part_no,description,maker,unit_price_usd,stock P-100,Sea water pump impeller,AquaMarine,240,8 V-220,DN50 globe valve,OceanFlow,180,14 F-310,Fuel filter element,MarinePure,45,50 # Supplier Terms AquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+      "sources": [
+        "catalogue.csv",
+        "supplier.md"
+      ],
+      "retrieved": [
+        {
+          "document": "catalogue.csv",
+          "text": "part_no,description,maker,unit_price_usd,stock\nP-100,Sea water pump impeller,AquaMarine,240,8\nV-220,DN50 globe valve,OceanFlow,180,14\nF-310,Fuel filter element,MarinePure,45,50",
+          "score": 0.102
+        },
+        {
+          "document": "supplier.md",
+          "text": "# Supplier Terms\nAquaMarine parts carry a 12-month warranty. OceanFlow valves carry an 18-month warranty. Orders above USD 1000 receive standard freight at no additional charge. Lead time for out-of-stock items is normally 14 business days.",
+          "score": 0.088
+        }
+      ],
+      "groundedness": 0.357,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.839,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "cross_document"
+    },
+    {
+      "case_id": "E024",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "adversarial"
+    }
+  ],
+  "aggregate": {
+    "groundedness": 0.598,
+    "correctness": 1.0,
+    "refusal": 1.0,
+    "retrieval": 1.0,
+    "contract": 1.0,
+    "overall": 0.899,
+    "passed": 24,
+    "total": 24
+  }
+}

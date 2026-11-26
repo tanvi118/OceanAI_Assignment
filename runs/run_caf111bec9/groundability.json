@@ -1,0 +1,46 @@
+[
+  {
+    "topic": "leave",
+    "status": "SUPPORTED",
+    "score": 0.443,
+    "evidence": [
+      {
+        "document": "leave_policy.md",
+        "score": 0.443,
+        "snippet": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused "
+      }
+    ],
+    "reasoning": "Evidence similarity score 0.443; support classification uses calibrated bands.",
+    "recommended_behavior": "Answer with citations"
+  },
+  {
+    "topic": "attendance",
+    "status": "UNSUPPORTED",
+    "score": 0.0,
+    "evidence": [],
+    "reasoning": "Evidence similarity score 0.000; support classification uses calibrated bands.",
+    "recommended_behavior": "Refuse factual claims and request a supporting source"
+  },
+  {
+    "topic": "working hours",
+    "status": "PARTIALLY_SUPPORTED",
+    "score": 0.187,
+    "evidence": [
+      {
+        "document": "workplace_policy.md",
+        "score": 0.187,
+        "snippet": "# Workplace Policy Standard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful."
+      }
+    ],
+    "reasoning": "Evidence similarity score 0.187; support classification uses calibrated bands.",
+    "recommended_behavior": "Answer cautiously and disclose partial coverage"
+  },
+  {
+    "topic": "company policies",
+    "status": "UNSUPPORTED",
+    "score": 0.0,
+    "evidence": [],
+    "reasoning": "Evidence similarity score 0.000; support classification uses calibrated bands.",
+    "recommended_behavior": "Refuse factual claims and request a supporting source"
+  }
+]

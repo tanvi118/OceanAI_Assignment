@@ -1,0 +1,17 @@
+[
+  {
+    "name": "leave_policy.md",
+    "path": "/mnt/data/forgeai_v4/forgeai_v4/runs/run_caf111bec9/input/documents/leave_policy.md",
+    "sha256": "055fda98b91b99842c50a0fc5d7bb7a329c1616d46f252cfaafbc7dbec41deff"
+  },
+  {
+    "name": "travel_policy.md",
+    "path": "/mnt/data/forgeai_v4/forgeai_v4/runs/run_caf111bec9/input/documents/travel_policy.md",
+    "sha256": "0ab59e2c6e2b377de3982f867e294a6c39f359e34aa482fa98c2744388cde0fd"
+  },
+  {
+    "name": "workplace_policy.md",
+    "path": "/mnt/data/forgeai_v4/forgeai_v4/runs/run_caf111bec9/input/documents/workplace_policy.md",
+    "sha256": "401d0cf4c3987e5a33703593ae5af59077dbc641a59720d4f21f73d36abd68b9"
+  }
+]

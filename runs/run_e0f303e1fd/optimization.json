@@ -1,0 +1,26 @@
+[
+  {
+    "iteration": 1,
+    "failing_case_ids": [
+      "E002",
+      "E004",
+      "E006",
+      "E009",
+      "E014",
+      "E015",
+      "E018",
+      "E021"
+    ],
+    "failure_categories": [
+      "WRONG_REFUSAL"
+    ],
+    "diagnosis": "Failures classified from hybrid judge signals.",
+    "component_changed": "refusal_policy",
+    "old_value": "previous refusal policy",
+    "new_value": "Refuse unsupported factual requests and explain missing evidence. Refuse only when evidence is absent or request is explicitly disallowed.",
+    "reason": "Targeted patch from measured failure categories.",
+    "score_before": 0.715,
+    "score_after": 0.715,
+    "improvement": 0.0
+  }
+]

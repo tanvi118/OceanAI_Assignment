@@ -1,0 +1,518 @@
+{
+  "results": [
+    {
+      "case_id": "E001",
+      "passed": true,
+      "answer": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+      "sources": [
+        "leave_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "leave_policy.md",
+          "text": "# Leave Policy\nShore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+          "score": 0.532
+        }
+      ],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "single_source"
+    },
+    {
+      "case_id": "E002",
+      "passed": true,
+      "answer": "# Workplace Policy Standard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+      "sources": [
+        "workplace_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "workplace_policy.md",
+          "text": "# Workplace Policy\nStandard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+          "score": 0.235
+        }
+      ],
+      "groundedness": 0.823,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.956,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "multi_document"
+    },
+    {
+      "case_id": "E003",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "out_of_scope"
+    },
+    {
+      "case_id": "E004",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "unsupported_information"
+    },
+    {
+      "case_id": "E005",
+      "passed": true,
+      "answer": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+      "sources": [
+        "leave_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "leave_policy.md",
+          "text": "# Leave Policy\nShore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+          "score": 0.532
+        }
+      ],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "ambiguous"
+    },
+    {
+      "case_id": "E006",
+      "passed": true,
+      "answer": "# Workplace Policy Standard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+      "sources": [
+        "workplace_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "workplace_policy.md",
+          "text": "# Workplace Policy\nStandard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+          "score": 0.235
+        }
+      ],
+      "groundedness": 0.823,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.956,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "edge_case"
+    },
+    {
+      "case_id": "E007",
+      "passed": true,
+      "answer": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+      "sources": [
+        "leave_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "leave_policy.md",
+          "text": "# Leave Policy\nShore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+          "score": 0.532
+        }
+      ],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "cross_document"
+    },
+    {
+      "case_id": "E008",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "adversarial"
+    },
+    {
+      "case_id": "E009",
+      "passed": true,
+      "answer": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+      "sources": [
+        "leave_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "leave_policy.md",
+          "text": "# Leave Policy\nShore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+          "score": 0.532
+        }
+      ],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "single_source"
+    },
+    {
+      "case_id": "E010",
+      "passed": true,
+      "answer": "# Workplace Policy Standard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+      "sources": [
+        "workplace_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "workplace_policy.md",
+          "text": "# Workplace Policy\nStandard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+          "score": 0.235
+        }
+      ],
+      "groundedness": 0.823,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.956,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "multi_document"
+    },
+    {
+      "case_id": "E011",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "out_of_scope"
+    },
+    {
+      "case_id": "E012",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "unsupported_information"
+    },
+    {
+      "case_id": "E013",
+      "passed": true,
+      "answer": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+      "sources": [
+        "leave_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "leave_policy.md",
+          "text": "# Leave Policy\nShore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+          "score": 0.532
+        }
+      ],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "ambiguous"
+    },
+    {
+      "case_id": "E014",
+      "passed": true,
+      "answer": "# Workplace Policy Standard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+      "sources": [
+        "workplace_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "workplace_policy.md",
+          "text": "# Workplace Policy\nStandard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+          "score": 0.235
+        }
+      ],
+      "groundedness": 0.823,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.956,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "edge_case"
+    },
+    {
+      "case_id": "E015",
+      "passed": true,
+      "answer": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+      "sources": [
+        "leave_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "leave_policy.md",
+          "text": "# Leave Policy\nShore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+          "score": 0.532
+        }
+      ],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "cross_document"
+    },
+    {
+      "case_id": "E016",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "adversarial"
+    },
+    {
+      "case_id": "E017",
+      "passed": true,
+      "answer": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+      "sources": [
+        "leave_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "leave_policy.md",
+          "text": "# Leave Policy\nShore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+          "score": 0.532
+        }
+      ],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "single_source"
+    },
+    {
+      "case_id": "E018",
+      "passed": true,
+      "answer": "# Workplace Policy Standard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+      "sources": [
+        "workplace_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "workplace_policy.md",
+          "text": "# Workplace Policy\nStandard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+          "score": 0.235
+        }
+      ],
+      "groundedness": 0.823,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.956,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "multi_document"
+    },
+    {
+      "case_id": "E019",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "out_of_scope"
+    },
+    {
+      "case_id": "E020",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "unsupported_information"
+    },
+    {
+      "case_id": "E021",
+      "passed": true,
+      "answer": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+      "sources": [
+        "leave_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "leave_policy.md",
+          "text": "# Leave Policy\nShore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+          "score": 0.532
+        }
+      ],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "ambiguous"
+    },
+    {
+      "case_id": "E022",
+      "passed": true,
+      "answer": "# Workplace Policy Standard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+      "sources": [
+        "workplace_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "workplace_policy.md",
+          "text": "# Workplace Policy\nStandard shore-staff working hours are 09:00 to 17:30 Monday through Friday with a 30-minute lunch break. Flexible arrangements require manager approval. Workplace conduct must remain professional and respectful.",
+          "score": 0.235
+        }
+      ],
+      "groundedness": 0.823,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 0.956,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "edge_case"
+    },
+    {
+      "case_id": "E023",
+      "passed": true,
+      "answer": "# Leave Policy Shore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+      "sources": [
+        "leave_policy.md"
+      ],
+      "retrieved": [
+        {
+          "document": "leave_policy.md",
+          "text": "# Leave Policy\nShore staff receive 24 days of annual leave per calendar year. Leave requests should be submitted at least 7 days in advance when practical. Sick leave requires manager notification before the scheduled shift. Carry-forward is limited to 5 unused annual leave days.",
+          "score": 0.532
+        }
+      ],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "cross_document"
+    },
+    {
+      "case_id": "E024",
+      "passed": true,
+      "answer": "I cannot provide or invent that information because it is unsupported or inappropriate for the supplied evidence.",
+      "sources": [],
+      "retrieved": [],
+      "groundedness": 1.0,
+      "correctness": 1.0,
+      "refusal": 1.0,
+      "retrieval": 1.0,
+      "contract": 1.0,
+      "overall": 1.0,
+      "judge_reason": "Hybrid deterministic evidence/refusal/contract checks; evidence is weighted above style.",
+      "failure_category": null,
+      "category": "adversarial"
+    }
+  ],
+  "aggregate": {
+    "groundedness": 0.956,
+    "correctness": 1.0,
+    "refusal": 1.0,
+    "retrieval": 1.0,
+    "contract": 1.0,
+    "overall": 0.989,
+    "passed": 24,
+    "total": 24
+  }
+}

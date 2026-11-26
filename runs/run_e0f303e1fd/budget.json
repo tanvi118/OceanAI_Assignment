@@ -1,0 +1,7 @@
+{
+  "model_calls": 0,
+  "fallback_calls": 96,
+  "elapsed_seconds": 0.08,
+  "approx_cost_usd": 0.0,
+  "note": "No external LLM key configured; grounded local fallback used."
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "topic": "spare parts",
+    "status": "UNSUPPORTED",
+    "score": 0.0,
+    "evidence": [],
+    "reasoning": "Evidence similarity score 0.000; support classification uses calibrated bands.",
+    "recommended_behavior": "Refuse factual claims and request a supporting source"
+  },
+  {
+    "topic": "catalogue",
+    "status": "UNSUPPORTED",
+    "score": 0.0,
+    "evidence": [],
+    "reasoning": "Evidence similarity score 0.000; support classification uses calibrated bands.",
+    "recommended_behavior": "Refuse factual claims and request a supporting source"
+  },
+  {
+    "topic": "prices",
+    "status": "UNSUPPORTED",
+    "score": 0.0,
+    "evidence": [],
+    "reasoning": "Evidence similarity score 0.000; support classification uses calibrated bands.",
+    "recommended_behavior": "Refuse factual claims and request a supporting source"
+  },
+  {
+    "topic": "stock",
+    "status": "UNSUPPORTED",
+    "score": 0.0,
+    "evidence": [],
+    "reasoning": "Evidence similarity score 0.000; support classification uses calibrated bands.",
+    "recommended_behavior": "Refuse factual claims and request a supporting source"
+  },
+  {
+    "topic": "supplier facts",
+    "status": "UNSUPPORTED",
+    "score": 0.0,
+    "evidence": [],
+    "reasoning": "Evidence similarity score 0.000; support classification uses calibrated bands.",
+    "recommended_behavior": "Refuse factual claims and request a supporting source"
+  },
+  {
+    "topic": "catalogue facts",
+    "status": "UNSUPPORTED",
+    "score": 0.0,
+    "evidence": [],
+    "reasoning": "Evidence similarity score 0.000; support classification uses calibrated bands.",
+    "recommended_behavior": "Refuse factual claims and request a supporting source"
+  }
+]

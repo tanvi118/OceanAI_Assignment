@@ -1,0 +1,9 @@
+{
+  "scores": {
+    "precision-first": 0.989,
+    "evidence-first": 0.989,
+    "concise-policy-first": 0.989
+  },
+  "winner": "evidence-first",
+  "tie_breaker": "overall score, then evidence-first > precision-first > concise-policy-first"
+}

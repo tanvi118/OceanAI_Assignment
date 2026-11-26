@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+scikit-learn
+numpy
+pandas
+pypdf
+python-docx
+httpx
+pytest
